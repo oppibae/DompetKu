@@ -1,7 +1,7 @@
 {
-  "name": "Uangku — Keuangan Pribadi",
-  "short_name": "Uangku",
-  "description": "Aplikasi pencatatan keuangan pribadi, budget, hutang/piutang, aset, tagihan rutin, skor finansial, dan investasi.",
+  "name": "DompetKu — Keuangan Pribadi",
+  "short_name": "DompetKu",
+  "description": "Aplikasi pencatatan keuangan pribadi, budget, hutang/piutang, aset, tagihan rutin, skor finansial, investasi, dan laporan PDF AI 4 Level.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
