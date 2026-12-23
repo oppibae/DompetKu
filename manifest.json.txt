@@ -1,0 +1,25 @@
+{
+  "name": "DompetKu — Catatan Keuangan",
+  "short_name": "DompetKu",
+  "description": "Aplikasi pencatatan keuangan pribadi dengan grafik bulanan, export CSV, dan dark mode.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1120",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
